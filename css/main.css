@@ -242,6 +242,32 @@ article header .single-line {
 #history img {
   max-width: 100%;
 }
+#history .timeline-wrap {
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: left;
+}
+#history .timeline-wrap img {
+  display: block;
+  width: 100%;
+}
+#history .timeline-duration {
+  position: absolute;
+  left: calc(401 / 1100 * 100%);
+  top: calc(167 / 1388 * 100% - 0.37em);
+  line-height: 0;
+  white-space: nowrap;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-size: calc(35 / 1100 * 100cqw);
+  color: #aaa;
+}
+#history .timeline-duration span {
+  font: inherit;
+}
 
 #socials .container {
   text-align: center;
@@ -349,6 +375,12 @@ footer.foot span {
 
   #history img {
     max-width: 640px;
+  }
+  #history .timeline-wrap {
+    max-width: 640px;
+  }
+  #history .timeline-wrap img {
+    max-width: 100%;
   }
 
   .info-input {

@@ -165,7 +165,22 @@
             <p>An overview of my recent professional and academic endeavours. Feel free to <a href="contact.html">contact me
             </a> with any questions. </p>
         </header>
-        <img src="images/timeline2026.png" alt="timeline of my career" class="timeline">
+        <div class="timeline-wrap">
+            <img src="images/timeline2026.png" alt="timeline of my career" class="timeline">
+            <span class="timeline-duration" data-start="2025-04"><span class="months">1 yr 9 mos</span> @ SD Worx</span>
+            <script>
+                (function () {
+                    var el = document.querySelector(".timeline-duration"),
+                        start = el.dataset.start.split("-"),
+                        now = new Date(),
+                        total = (now.getFullYear() - start[0]) * 12 + (now.getMonth() + 1 - start[1]) + 1,
+                        y = Math.floor(total / 12), m = total % 12, parts = [];
+                    if (y) parts.push(y + (y === 1 ? " yr" : " yrs"));
+                    if (m) parts.push(m + (m === 1 ? " mo" : " mos"));
+                    el.querySelector(".months").textContent = parts.join(" ");
+                })();
+            </script>
+        </div>
     </div>
 </article>
 

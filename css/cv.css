@@ -339,10 +339,41 @@ ul.education span {
   color: var(--transparant-white);
 }
 
+ul.education span.years {
+  display: inline;
+  white-space: nowrap;
+}
+
+ul.education span.note {
+  font-style: italic;
+}
+
+.timeline-wrap {
+  position: relative;
+  container-type: inline-size;
+  margin-top: 2mm;
+}
+
 img.timeline {
   display: block;
   width: 100%;
-  margin-top: 2mm;
+}
+
+/* live duration drawn over the artwork; coordinates are in artwork pixels (1100x1388) */
+.timeline-duration {
+  position: absolute;
+  left: calc(401 / 1100 * 100%);
+  top: calc(167 / 1388 * 100% - 0.37em);
+  line-height: 0;
+  white-space: nowrap;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-size: calc(35 / 1100 * 100cqw);
+  color: #aaa;
+}
+
+.timeline-duration span {
+  font: inherit;
 }
 
 @media print {
