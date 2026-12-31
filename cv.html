@@ -39,7 +39,7 @@
                 </li>
                 <li>
                     <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-3a15 15 0 0 0-1.300-4A8 8 0 0 1 18.900 8zM12 4c.8 1.200 1.500 2.500 1.900 4h-3.800c.4-1.500 1.100-2.800 1.900-4zM4.300 14a8 8 0 0 1 0-4h3.400a16 16 0 0 0 0 4H4.300zm.8 2h3a15 15 0 0 0 1.300 4A8 8 0 0 1 5.100 16zm3-8h-3a8 8 0 0 1 4.300-4A15 15 0 0 0 8.100 8zM12 20c-.8-1.200-1.500-2.500-1.900-4h3.800c-.4 1.500-1.100 2.800-1.900 4zm2.300-6H9.700a14 14 0 0 1 0-4h4.600a14 14 0 0 1 0 4zm.3 6a15 15 0 0 0 1.300-4h3a8 8 0 0 1-4.300 4zm1.700-6a16 16 0 0 0 0-4h3.400a8 8 0 0 1 0 4h-3.400z"/></svg>
-                    <a href="https://bendesmedt.github.io">bendesmedt.github.io</a>
+                    <a href="https://bendesmedt.net">bendesmedt.net</a>
                 </li>
                 <li>
                     <svg viewBox="0 0 24 24"><path d="M18.900 6a1.500 1.500 0 0 0-1.400-1h-11a1.500 1.500 0 0 0-1.400 1L3 12v8a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1h12v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-8l-2.100-6zM6.500 16a1.500 1.500 0 1 1 0-3 1.500 1.500 0 0 1 0 3zm11 0a1.500 1.500 0 1 1 0-3 1.500 1.500 0 0 1 0 3zM5 11l1.500-4.500h11L19 11H5z"/></svg>
@@ -183,16 +183,32 @@
             <section class="block">
                 <h2><svg class="icon" viewBox="0 0 24 24"><path d="M12 3L1 9l11 6 9-4.910V17h2V9L12 3zM5 13.180v4L12 21l7-3.820v-4L12 17l-7-3.820z"/></svg>Education <span class="brace">{</span></h2>
                 <ul class="education">
-                    <li><strong>Bachelor Physiotherapy</strong><span>VUB · 2015 – 2020</span></li>
-                    <li><strong>Choreographer / teacher</strong><span>Various schools &amp; companies · 2004 – 2013</span></li>
-                    <li><strong>Dance studies</strong><span>2001 – 2006</span></li>
+                    <li><strong>Bachelor Physiotherapy</strong><span>VUB · <span class="years">2015 – 2020</span></span></li>
+                    <li><strong>Bachelor of Choreography</strong><span>Fontys Dance Academy, Tilburg · <span class="years">2002 – 2006</span></span></li>
+                    <li><strong>Dance Teacher Training</strong><span>Rotterdam Dance Academy, Rotterdam · <span class="years">2001 – 2002</span></span></li>
+                    <li><strong>Secondary Arts Education, Drama</strong><span>Kunsthumaniora Brussel · <span class="years">1998 – 2001</span></span><span class="note">Prize for best integrated final project</span></li>
                 </ul>
                 <span class="brace close">}</span>
             </section>
 
             <section class="block">
                 <h2><svg class="icon" viewBox="0 0 24 24"><path d="M12.500 8c-2.650 0-5.050 1-6.900 2.600L2 7v9h9l-3.620-3.620c1.390-1.160 3.160-1.880 5.120-1.880 3.540 0 6.550 2.310 7.600 5.500l2.370-.780C21.080 11.030 17.150 8 12.500 8z"/></svg>History <span class="brace">{</span></h2>
-                <img class="timeline" src="images/timeline2026.png" alt="career timeline"/>
+                <div class="timeline-wrap">
+                    <img class="timeline" src="images/timeline2026.png" alt="career timeline"/>
+                    <span class="timeline-duration" data-start="2025-04"><span class="months">1 yr 9 mos</span> @ SD Worx</span>
+                    <script>
+                        (function () {
+                            var el = document.querySelector(".timeline-duration"),
+                                start = el.dataset.start.split("-"),
+                                now = new Date(),
+                                total = (now.getFullYear() - start[0]) * 12 + (now.getMonth() + 1 - start[1]) + 1,
+                                y = Math.floor(total / 12), m = total % 12, parts = [];
+                            if (y) parts.push(y + (y === 1 ? " yr" : " yrs"));
+                            if (m) parts.push(m + (m === 1 ? " mo" : " mos"));
+                            el.querySelector(".months").textContent = parts.join(" ");
+                        })();
+                    </script>
+                </div>
                 <span class="brace close">}</span>
             </section>
         </div>
